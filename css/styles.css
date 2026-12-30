@@ -231,6 +231,10 @@ a {
     text-underline-offset: 0.22em;
 }
 
+#about:focus {
+    outline: none;
+}
+
 h1, h2, p {
     margin: 0;
 }
@@ -241,8 +245,7 @@ h1 {
     letter-spacing: -0.055em;
     line-height: 1;
 }
-
-.projects {
+projects {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 3rem clamp(1.25rem, 2vw, 2rem);
