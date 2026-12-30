@@ -231,7 +231,8 @@ a {
     text-underline-offset: 0.22em;
 }
 
-#about:focus {
+#about:focus,
+#project:focus {
     outline: none;
 }
 
