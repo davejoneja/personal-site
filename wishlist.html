@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wishlist — Dave Joneja</title>
+    <meta name="description" content="Dave Joneja’s wishlist, arranged by price.">
+    <meta property="og:title" content="Wishlist — Dave Joneja">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.davejoneja.com/wishlist.html">
+    <meta property="og:image" content="https://www.davejoneja.com/images/d-share.png">
+    <meta property="og:image:alt" content="Dave Joneja’s white D logo on black">
+    <link rel="icon" href="images/d.ico">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/wishlist.css">
+    <script src="js/site.js" defer></script>
+    <script src="js/wishlist.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Dave Joneja</h1>
+        <button class="menu-button" id="open-menu" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <dialog id="drawer" aria-label="Site menu">
+        <button class="menu-button" type="button" aria-label="Close menu" autofocus>
+            <span></span><span></span>
+        </button>
+        <nav aria-label="Main">
+            <a href="index.html">Projects</a>
+            <a href="about.html">About me</a>
+            <a href="resume.html">Resume</a>
+        </nav>
+    </dialog>
+
+    <main id="wishlist">
+        <div class="wish-heading">
+            <h2>Wishlist</h2>
+        </div>
+        <div class="wish-types" role="group" aria-label="Filter wishlist by type" hidden>
+            <button type="button" value="all" aria-pressed="true">All</button>
+            <button type="button" value="clothing" aria-pressed="false">Clothing</button>
+            <button type="button" value="fitness" aria-pressed="false">Fitness</button>
+            <button type="button" value="tech" aria-pressed="false">Tech</button>
+            <button type="button" value="cosmetics" aria-pressed="false">Cosmetics</button>
+            <button type="button" value="misc" aria-pressed="false">Misc</button>
+        </div>
+        <ol class="wish-list" aria-label="Wishlist, lowest price first">
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview 101 Liquid Hydration" aria-haspopup="dialog">
+                        <img src="images/wishlist/liquid.webp" alt="White Geek &amp; Gorgeous Liquid Hydration mist bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://geekandgorgeous.us/products/liquid-hydration" target="_blank" rel="noopener noreferrer">101 Liquid Hydration</a>
+                    <small>Geek &amp; Gorgeous · 110 ml</small>
+                </div>
+                <data value="8.90">$8.90</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Toleriane Hydrating Gentle Cleanser" aria-haspopup="dialog">
+                        <img src="images/wishlist/cleanser.webp" alt="Toleriane Hydrating Gentle Cleanser in a white pump bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.laroche-posay.us/our-products/face/face-wash/toleriane-hydrating-gentle-facial-cleanser-tolerianehydratinggentlefacialcleanser.html" target="_blank" rel="noopener noreferrer">Toleriane Hydrating Gentle Cleanser</a>
+                    <small>La Roche-Posay · 400 ml</small>
+                </div>
+                <data value="19.99">$19.99</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Sea Salt Spray" aria-haspopup="dialog">
+                        <img src="images/wishlist/salt.webp" alt="Black BASED Sea Salt Spray bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://based.com/products/sea-salt-spray" target="_blank" rel="noopener noreferrer">Sea Salt Spray</a>
+                    <small>BASED Bodyworks · 250 ml</small>
+                </div>
+                <data value="20.00">$20</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Toleriane Double Repair Matte Moisturizer" aria-haspopup="dialog">
+                        <img src="images/wishlist/matte.webp" alt="Blue tube of Toleriane Double Repair Matte Face Moisturizer" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.laroche-posay.us/our-products/face/face-moisturizer/toleriane-double-repair-matte-face-moisturizer-for-oily-skin-3337875782999.html" target="_blank" rel="noopener noreferrer">Toleriane Double Repair Matte Moisturizer</a>
+                    <small>La Roche-Posay</small>
+                </div>
+                <data value="24.99">$24.99</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview SOS Facial Spray" aria-haspopup="dialog">
+                        <img src="images/wishlist/tower.webp" alt="Tower 28 SOS spray in an orange bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.tower28beauty.com/products/sos-daily-facial-rescue-spray?variant=13413450186807" target="_blank" rel="noopener noreferrer">SOS Facial Spray</a>
+                    <small>Tower 28 · 4 fl oz</small>
+                </div>
+                <data value="28.00">$28</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Hyalu B5 Hyaluronic Acid Serum" aria-haspopup="dialog">
+                        <img src="images/wishlist/hyalu.webp" alt="Blue Hyalu B5 Pure Hyaluronic Acid Serum dropper bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.laroche-posay.us/our-products/face/face-serum/hyalu-b5-pure-hyaluronic-acid-serum-3337875583626.html" target="_blank" rel="noopener noreferrer">Hyalu B5 Hyaluronic Acid Serum</a>
+                    <small>La Roche-Posay · 30 ml · Alternative to Mela B3</small>
+                </div>
+                <data value="39.99">$39.99</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Mela B3 Dark Spot Serum" aria-haspopup="dialog">
+                        <img src="images/wishlist/mela.webp" alt="Purple Mela B3 Dark Spot Serum dropper bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.laroche-posay.us/our-products/face/face-serum/mela-b3-dark-spot-serum-with-melasyl-niacinamide-3337875890021.html" target="_blank" rel="noopener noreferrer">Mela B3 Dark Spot Serum</a>
+                    <small>La Roche-Posay · 30 ml</small>
+                </div>
+                <data value="44.99">$44.99</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Anthelios AOX Serum SPF 50" aria-haspopup="dialog">
+                        <img src="images/wishlist/aox.webp" alt="White pump bottle of Anthelios AOX Daily Antioxidant Serum SPF 50" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.laroche-posay.us/our-products/sun/face-sunscreen/anthelios-aox-antioxidant-serum-with-spf-50-sunscreen-3606000403703.html" target="_blank" rel="noopener noreferrer">Anthelios AOX Serum SPF 50</a>
+                    <small>La Roche-Posay · Morning only</small>
+                </div>
+                <data value="44.99">$44.99</data>
+            </li>
+            <li data-type="clothing">
+                <figure>
+                    <button type="button" aria-label="Preview Yu-Gi-Oh!® Sweats" aria-haspopup="dialog">
+                        <img src="images/wishlist/sweats.webp" alt="Black YoungLA sweatpants with a purple Yu-Gi-Oh! print" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.youngla.com/products/2004" target="_blank" rel="noopener noreferrer">Yu-Gi-Oh!® Sweats</a>
+                    <small>YoungLA · 2004</small>
+                </div>
+                <data value="68.00">$68</data>
+            </li>
+            <li data-type="clothing">
+                <figure>
+                    <button type="button" aria-label="Preview Cinched Baggy Sweatpants" aria-haspopup="dialog">
+                        <img src="images/wishlist/mnml.webp" alt="Heather grey wide-leg sweatpants" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://shop.tiktok.com/us/pdp/mnml-cinched-baggy-sweatpants-vintage-wash-cotton-fleece/1732139184013283710" target="_blank" rel="noopener noreferrer">Cinched Baggy Sweatpants</a>
+                    <small>mnml</small>
+                </div>
+                <data value="101.40">$101.40</data>
+            </li>
+            <li data-type="fitness">
+                <figure>
+                    <button type="button" aria-label="Preview Gold Standard Whey" aria-haspopup="dialog">
+                        <img src="images/wishlist/whey.webp" alt="Five-pound tub of Gold Standard vanilla whey" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.gnc.com/optimum-nutrition/350283.html" target="_blank" rel="noopener noreferrer">Gold Standard Whey</a>
+                    <small>Optimum Nutrition · Vanilla Ice Cream · 5 lb</small>
+                </div>
+                <data value="114.99">$114.99</data>
+            </li>
+            <li data-type="misc">
+                <figure>
+                    <button type="button" aria-label="Preview ION Water Flosser" aria-haspopup="dialog">
+                        <img src="images/wishlist/water.webp" alt="White Waterpik ION countertop water flosser" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://store.waterpik.com/products/wf-31cd010-1" target="_blank" rel="noopener noreferrer">ION Water Flosser</a>
+                    <small>Waterpik · White</small>
+                </div>
+                <data value="129.99">$129.99</data>
+            </li>
+            <li data-type="clothing">
+                <figure>
+                    <button type="button" aria-label="Preview Wide Leg Scimitar Jeans" aria-haspopup="dialog">
+                        <img src="images/wishlist/jeans.webp" alt="Light blue wide-leg jeans" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://ultimus12.com/en-us/products/wide-leg-scimitar-jeans?variant=47747951132909" target="_blank" rel="noopener noreferrer">Wide Leg Scimitar Jeans</a>
+                    <small>Madwitch · Blue · M</small>
+                </div>
+                <data value="136.00">$136</data>
+            </li>
+            <li data-type="fitness">
+                <figure>
+                    <button type="button" aria-label="Preview Cloud X 5" aria-haspopup="dialog">
+                        <img src="images/wishlist/on.webp" alt="On Cloud X 5 in ivory and desert" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.on.com/en-us/products/cloud-x-5-m-3mg3008/mens/ivory-desert-shoes-3MG30084804" target="_blank" rel="noopener noreferrer">Cloud X 5</a>
+                    <small>On · Ivory / Desert</small>
+                </div>
+                <data value="160.00">$160</data>
+            </li>
+            <li data-type="clothing">
+                <figure>
+                    <button type="button" aria-label="Preview New Year Knit Jacket" aria-haspopup="dialog">
+                        <img src="images/wishlist/adidas.webp" alt="Dark blue adidas knit jacket with gold details" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.adidas.com/us/new-year-knit-jacket/KR5064.html" target="_blank" rel="noopener noreferrer">New Year Knit Jacket</a>
+                    <small>adidas · Dark blue · M</small>
+                </div>
+                <data value="170.00">$170</data>
+            </li>
+            <li data-type="clothing">
+                <figure>
+                    <button type="button" aria-label="Preview Short Denim Jacket" aria-haspopup="dialog">
+                        <img src="images/wishlist/jacket.webp" alt="Short silhouette blue denim jacket" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://ultimus12.com/en-us/products/short-silhouette-denim-jacket?variant=48583195295981" target="_blank" rel="noopener noreferrer">Short Denim Jacket</a>
+                    <small>Unvesno · Blue · M · Sold out</small>
+                </div>
+                <data value="193.00">$193</data>
+            </li>
+            <li data-type="misc">
+                <figure>
+                    <button type="button" aria-label="Preview LL Kleisch" aria-haspopup="dialog">
+                        <img src="images/wishlist/kleisch.webp" alt="Chiachi Chao’s Kleisch type specimen with Latin and East Asian text" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://lineto.com/typefaces/kleisch/pricing" target="_blank" rel="noopener noreferrer">LL Kleisch Web License</a>
+                    <small>Lineto · Per style</small>
+                </div>
+                <data value="CHF 190">CHF 190+</data>
+            </li>
+            <li data-type="tech">
+                <figure>
+                    <button type="button" aria-label="Preview AirPods Pro 3" aria-haspopup="dialog">
+                        <img src="images/wishlist/apple.webp" alt="AirPods Pro 3 and charging case" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.apple.com/shop/buy-airpods/airpods-pro-3" target="_blank" rel="noopener noreferrer">AirPods Pro 3</a>
+                    <small>Apple</small>
+                </div>
+                <data value="249.00">$249</data>
+            </li>
+            <li data-type="cosmetics">
+                <figure>
+                    <button type="button" aria-label="Preview Thé Matcha 26" aria-haspopup="dialog">
+                        <img src="images/wishlist/lelabo.webp" alt="Le Labo Thé Matcha 26 perfume bottle" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.nordstrom.com/s/the-matcha-26-eau-de-parfum/6513177?color=no+color&amp;size=1.7+ounce" target="_blank" rel="noopener noreferrer">Thé Matcha 26</a>
+                    <small>Le Labo · 1.7 fl oz</small>
+                </div>
+                <data value="250.00">$250</data>
+            </li>
+            <li data-type="tech">
+                <figure>
+                    <button type="button" aria-label="Preview Element Gaming PC" aria-haspopup="dialog">
+                        <img src="images/wishlist/pc.webp" alt="Black iBUYPOWER Element desktop with illuminated fans" width="88" height="88">
+                    </button>
+                </figure>
+                <div>
+                    <a href="https://www.costco.com/p/-/ibuypower-element-gaming-desktop-amd-ryzen-7-9800x3d-nvidia-geforce-rtx-5070-12gb-32gb-ram-2tb-ssd-windows-11-home/4000449752" target="_blank" rel="noopener noreferrer">Element Gaming PC</a>
+                    <small>iBUYPOWER · Ryzen 7 9800X3D · RTX 5070 · 32 GB / 2 TB</small>
+                </div>
+                <data value="2499.99">$2,499.99</data>
+            </li>
+        </ol>
+    </main>
+
+    <footer id="contact" aria-label="Contact">
+        <address>
+            <a href="https://www.linkedin.com/in/dave-joneja/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/davejoneja" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </address>
+    </footer>
+    <dialog id="viewer" aria-label="Product preview">
+        <button type="button">Close ×</button>
+        <img alt="">
+    </dialog>
+</body>
+</html>

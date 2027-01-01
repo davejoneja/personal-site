@@ -35,25 +35,22 @@
         <nav aria-label="Main">
             <a href="#projects" aria-current="page">Projects</a>
             <a href="about.html">About me</a>
-            <a href="journal.html">Journal</a>
             <a href="resume.html">Resume</a>
-            <a href="donate.html">Donate</a>
         </nav>
     </dialog>
 
     <main>
-        <section id="projects" class="toc" aria-labelledby="contents-title">
-            <h2 class="label" id="contents-title">Projects</h2>
+        <section id="projects" class="toc" aria-label="Projects by year">
             <div class="years">
                 <div id="year-2026">
-                    <h3><a href="#xcite">2026</a></h3>
+                    <h2 class="breadcrumb">2026</h2>
                     <ul>
                         <li><a href="#xcite">Xcite Esports</a></li>
                         <li><a href="#site">Personal site</a></li>
                     </ul>
                 </div>
                 <div id="year-2025">
-                    <h3><a href="#visible">2025</a></h3>
+                    <h2 class="breadcrumb">2025</h2>
                     <ul>
                         <li><a href="#visible">Visible Invincibles</a></li>
                         <li><a href="#lite">Lite Up Ur Lyfe Auto Parts</a></li>
@@ -65,7 +62,7 @@
         </section>
 
         <article id="xcite">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2026">2026</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2026</div>
             <h2>Xcite Esports</h2>
             <p>When two friends and I started Xcite Esports, we built a website to display brackets and matchups for our high school VALORANT tournaments in Illinois. As Xcite grew, we wanted to run every part of our tournaments on a platform we built in-house.</p>
             <p>We expanded the site to track individual player statistics across tournaments and built search tools for college recruiters looking for talent. Working on the backend with Node.js and Express taught me how to manage login sessions and keep sensitive account information separate from the statistics recruiters could see.</p>
@@ -78,14 +75,14 @@
         </article>
 
         <article id="site">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2026">2026</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2026</div>
             <h2>Personal site</h2>
             <p>I wanted a place to write about what I build and, occasionally, what I’m reading or where I’ve been. I kept coming back to the way a book is organized. The first thing you see here is a table of contents, and you can jump to a project or read straight through.</p>
-            <p>I wrote the site in HTML, CSS, and JavaScript and host it on GitHub Pages. I spent most of my time on the typography, adjusting the line length and spacing in EB Garamond until the same paragraph felt comfortable to read on my phone and at my desk.</p>
+            <p>I wrote the site in HTML, CSS, and JavaScript and host it on GitHub Pages. I spent most of my time on the typography, adjusting the line length and spacing in Source Han Serif until the same paragraph felt comfortable to read on my phone and at my desk.</p>
         </article>
 
         <article id="visible">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2025">2025</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2025</div>
             <h2>Visible Invincibles</h2>
             <p>Through Braven, my team worked with Young Invincibles to explore how we could encourage alumni to attend more events and stay involved. One of my teammates was researching gamification as part of their doctoral coursework. We put that research into practice by building a working prototype of an alumni portal where members could earn points toward rewards for attending events.</p>
             <p>I built the events page and designed its layout, icons, and graphics. I wanted alumni to be able to see the whole month at a glance and still have room to read about an event before signing up. I paired a calendar with a detailed agenda so they could do both on the same page.</p>
@@ -98,7 +95,7 @@
         </article>
 
         <article id="lite">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2025">2025</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2025</div>
             <h2>Lite Up Ur Lyfe Auto Parts</h2>
             <p>For CSCI 467, my software engineering course at Northern Illinois University, my group built an online auto parts store using PHP, JavaScript, and SQL. We shared the work of connecting the storefront to an inventory database and building the checkout and payment pages.</p>
             <p>Before we had a GitHub repository, we used a VS Code extension that let us edit the same files at the same time. It felt a lot like working in Google Docs, right down to seeing everyone’s cursor move around the page. Writing code together that way was one of my favorite parts of the course.</p>
@@ -111,7 +108,7 @@
         </article>
 
         <article id="payroll">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2025">2025</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2025</div>
             <h2>Driver Ledger</h2>
             <p>Interactive CLI payroll and manifest engine for trucking logistics, written in Python. Supports per-mile rates, flat stop fees, load percentages, fuel deductions, and proof-of-delivery verification flags.</p>
             <p>Unstructured stop logs from emailed forms are entered via a guided terminal workflow with local JSON address and coordinate caching. Addresses are geocoded and queried against a heavy-vehicle routing API to compute driving mileage automatically.</p>
@@ -119,7 +116,7 @@
         </article>
 
         <article id="twitch">
-            <div class="breadcrumb"><a href="#projects">Projects</a> <span aria-hidden="true">/</span> <a href="#year-2025">2025</a></div>
+            <div class="breadcrumb">Projects <span aria-hidden="true">/</span> 2025</div>
             <h2>Twitch Griefs</h2>
             <p>I built a Fabric mod that lets Twitch chat interfere with a single-player game of Minecraft. A viewer can type <code>!creeper</code> to spawn a Creeper a few blocks away from me. If they’re feeling particularly creative, <code>!jockey</code> sends a baby zombie riding a chicken.</p>
             <p>The mod uses Twitch4J to listen for commands and spawn the corresponding mobs near the player. It’s an early build for Minecraft Java Edition 1.21.5 with five working commands.</p>
@@ -128,8 +125,6 @@
 
     <footer id="contact" aria-label="Contact">
         <address>
-            <a href="mailto:jonejd4ve@gmail.com">jonejd4ve@gmail.com</a>
-            <a href="tel:+17347178198">734.717.8198</a>
             <a href="https://www.linkedin.com/in/dave-joneja/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://github.com/davejoneja" target="_blank" rel="noopener noreferrer">GitHub</a>
         </address>

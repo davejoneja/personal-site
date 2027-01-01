@@ -29,7 +29,7 @@ async function showResume() {
 
     const viewer = document.createElement('object');
     viewer.type = 'application/pdf';
-    viewer.data = pdfLink.href + '#view=FitH&navpanes=0&toolbar=0';
+    viewer.data = pdfLink.href + '#view=FitH&toolbar=1';
     viewer.setAttribute('aria-label', 'Dave Joneja’s resume');
     viewer.append(pdfLink);
     viewer.addEventListener('error', () => {

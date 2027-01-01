@@ -1,15 +1,8 @@
+/* Local subset of Adobe Source Han Serif CN, renamed under the OFL. */
 @font-face {
-    font-family: "EB Garamond";
-    src: url("../fonts/eb-garamond.woff2") format("woff2");
-    font-weight: 400 800;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "EB Garamond";
-    src: url("../fonts/eb-garamond-italic.woff2") format("woff2");
-    font-weight: 400 800;
-    font-style: italic;
+    font-family: "Han Serif CN";
+    src: url("../fonts/han-serif-cn.woff2") format("woff2");
+    font-weight: 250 900;
     font-display: swap;
 }
 
@@ -28,6 +21,8 @@
 }
 
 html {
+    font-family: "Han Serif CN", "Source Han Serif SC", Georgia, "Songti SC", SimSun, serif;
+    font-variant-east-asian: proportional-width;
     background: var(--paper);
     color: var(--ink);
     scroll-padding-top: calc(var(--header-height) + 1.25rem);
@@ -40,7 +35,8 @@ body {
     max-width: 49rem;
     margin: 0 auto;
     padding: var(--header-height) 1.5rem 2.3rem;
-    font: 400 1.33rem/1.51 "EB Garamond", Georgia, serif;
+    font-size: 1.24rem;
+    line-height: 1.56;
 }
 
 h1, h2, p, ul, figure {
@@ -166,7 +162,6 @@ dialog {
 
 #drawer nav {
     display: flex;
-    flex: 1 0 auto;
     flex-direction: column;
     font-size: 1.55rem;
     line-height: 1.25;
@@ -181,33 +176,15 @@ nav a[aria-current] {
     font-style: italic;
 }
 
-#drawer nav a:last-child {
-    margin-top: auto;
-}
-
 /* Contents and project descriptions */
-.toc {
+.toc, #journal {
     margin-top: 2.6rem;
 }
 
-.label {
-    margin-bottom: 0.8rem;
-    color: var(--accent);
-    font-size: 1.18rem;
-    font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
 .toc ul {
+    list-style: none;
     padding: 0;
-    padding-inline-start: 4ch;
     font-size: 1.38rem;
-}
-
-.toc li::marker {
-    content: "–\2002";
-    color: var(--accent);
 }
 
 .toc li a {
@@ -221,19 +198,13 @@ nav a[aria-current] {
     gap: 1.2rem;
 }
 
-.years h3 {
-    margin: 0 0 0.2rem;
-    font-size: 1.45rem;
-    font-weight: 500;
-    font-variant-numeric: lining-nums;
-}
-
 .breadcrumb {
     display: flex;
     gap: 0.55rem;
     margin-bottom: 0.45rem;
     color: var(--accent);
     font-size: 1.08rem;
+    font-weight: 400;
     font-variant-numeric: lining-nums;
 }
 
@@ -259,7 +230,7 @@ article + article, #about {
     padding-top: 0.4rem;
 }
 
-article h2, #about h2, #donate h1 {
+article h2:where(:not(.breadcrumb)), #about h2, #donate h1 {
     margin-bottom: 1.05rem;
     color: var(--heading);
     font-size: clamp(2rem, 4vw, 2.5rem);
@@ -315,132 +286,28 @@ figure img {
 }
 
 /* Journal */
-#journal {
-    margin-top: 2.6rem;
-}
-
 #journal article:first-of-type {
-    margin-top: 1.8rem;
-}
-
-#journal h3 {
-    margin: 0 0 0.8rem;
-    color: var(--heading);
-    font-size: 1.5rem;
-    font-weight: 500;
-    font-variant-numeric: lining-nums;
+    margin-top: 0;
 }
 
 #journal figure {
     margin-top: 1.1rem;
 }
 
-.order {
-    margin-top: 0.8rem;
-    padding: 0;
-    list-style: none;
+.order [lang="zh-Hans"] {
+    font-size: 0.88em;
+    white-space: nowrap;
 }
 
-.order li {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    column-gap: 0.8rem;
-    margin-bottom: 0.35rem;
-}
-
-.order span {
-    font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif;
-    font-size: 0.79em;
+.order .translation {
+    font-size: 0.95em;
     color: var(--accent);
-}
-
-@media (max-width: 30rem) {
-    .order span {
-        flex-basis: 100%;
-    }
 }
 
 #journal figure img {
     aspect-ratio: 3 / 2;
     object-fit: cover;
     object-position: 50% 25%;
-}
-
-.comments {
-    margin-top: 0.35rem;
-    font-size: 1.12rem;
-}
-
-.comments summary {
-    width: fit-content;
-    list-style: none;
-    padding: 0.55rem 0;
-    font-size: 1rem;
-    font-style: italic;
-    color: #908e8a;
-    cursor: pointer;
-}
-
-.comments summary::-webkit-details-marker {
-    display: none;
-}
-
-.comments summary:is(:hover, :focus-visible),
-.comments[open] summary {
-    color: var(--ink);
-}
-
-.thread-status, .comments time, .comment-actions span {
-    color: var(--accent);
-    font-size: 1rem;
-}
-
-.comments form {
-    margin-top: 1rem;
-}
-
-.comments textarea {
-    display: block;
-    width: 100%;
-    margin: 0.45rem 0;
-    padding: 0.65rem;
-    font: inherit;
-    color: var(--ink);
-    background: #19191b;
-    border: 1px solid #555;
-    border-radius: 3px;
-    resize: vertical;
-}
-
-.comment-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.comment-actions button {
-    padding: 0.45rem 0.9rem;
-    border-radius: 3px;
-    background: var(--ink);
-    color: var(--paper);
-}
-
-.comment-actions button:disabled {
-    opacity: 0.6;
-}
-
-.comments ol {
-    list-style: none;
-    padding: 0;
-}
-
-.comments li {
-    margin-top: 1.4rem;
-    overflow-wrap: anywhere;
-    white-space: pre-wrap;
 }
 
 /* Resume */
@@ -479,14 +346,6 @@ footer a {
     white-space: nowrap;
 }
 
-footer a:nth-child(3) {
-    margin-left: auto;
-}
-
-footer a[href^="tel"] {
-    font-variant-numeric: lining-nums;
-}
-
 @media (prefers-reduced-motion: reduce) {
     #drawer {
         transition: none;
@@ -505,13 +364,8 @@ footer a[href^="tel"] {
         font-size: 1.18rem;
     }
 
-    .toc {
+    .toc, #journal {
         margin-top: 2rem;
-    }
-
-    .label {
-        margin-bottom: 0.55rem;
-        font-size: 1.05rem;
     }
 
     .toc ul {
@@ -520,10 +374,6 @@ footer a[href^="tel"] {
 
     .years {
         grid-template-columns: 1fr;
-    }
-
-    .years h3 {
-        font-size: 1.3rem;
     }
 
     .toc li a {
@@ -538,26 +388,13 @@ footer a[href^="tel"] {
         padding-top: 0.5rem;
     }
 
-    article h2 {
+    article h2:where(:not(.breadcrumb)) {
         margin-bottom: 0.8rem;
         font-size: clamp(1.55rem, 7.2vw, 2rem);
     }
 
     footer {
         font-size: 1.06rem;
-    }
-
-    footer address {
-        display: grid;
-        grid-template-columns: auto auto;
-        grid-template-rows: auto auto;
-        grid-auto-flow: column;
-        gap: 0 1rem;
-        justify-content: space-between;
-    }
-
-    footer a:nth-child(3) {
-        margin-left: 0;
     }
 }
 

@@ -18,7 +18,6 @@
     <link rel="icon" href="images/d.ico">
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/site.js" defer></script>
-    <script src="js/comments.js" defer></script>
 </head>
 <body>
     <header>
@@ -36,60 +35,36 @@
         <nav aria-label="Main">
             <a href="index.html">Projects</a>
             <a href="about.html">About me</a>
-            <a href="#journal" aria-current="page">Journal</a>
             <a href="resume.html">Resume</a>
-            <a href="donate.html">Donate</a>
         </nav>
     </dialog>
 
-    <main id="journal" data-comments-url="">
-        <h2 class="label">Journal</h2>
+    <main id="journal" aria-label="Journal">
         <article id="dune">
-            <h3><a href="#dune"><time datetime="2026-12-31">December 31, 2026</time></a></h3>
-            <p>Saw <cite>Dune</cite> in IMAX 70mm near Vaughan Mills in Ontario. I loved the costumes, especially Anya’s outfit and Timothée’s baggy look. The worm-riding scene was incredible on that screen, and I’m still thinking about that ship that looked like the Death Star.</p>
-            <details class="comments">
-                <summary>Leave a comment</summary>
-            </details>
+            <h2 class="breadcrumb"><time datetime="2026-12-31">December 31, 2026</time></h2>
+            <p>Saw <cite>Dune</cite> in IMAX 70mm near Vaughan Mills in Ontario. The worm-riding scene was incredible on that screen. The IMAX sound lowkey shattered my eardrums.</p>
+            <p>Big fan of Anya Taylor-Joy’s robe and Timothée Chalamet’s look as the blind wanderer.</p>
         </article>
 
         <article id="toronto">
-            <h3><a href="#toronto"><time datetime="2026-12-30">December 30, 2026</time></a></h3>
-            <p>Stopped at Mom’s Pan Fried Bun while I was in the Toronto area. Here’s what I ordered.</p>
-            <ul class="order">
-                <li>Braised Pork Pan-Fried Buns <span lang="zh-Hans">酱香老娘水煎包</span></li>
-                <li>Mango Sago <span lang="zh-Hans">芒果西米露</span></li>
-                <li>Braised Beef Noodle Soup <span lang="zh-Hans">红烧牛肉面</span></li>
-            </ul>
+            <h2 class="breadcrumb"><time datetime="2026-12-30">December 30, 2026</time></h2>
+            <p class="order">We stopped at Mom’s Pan Fried Buns while in Ontario and ordered the
+                <span lang="zh-Hans">酱香老娘水煎包</span> <span class="translation">(Braised Pork Pan-Fried Buns)</span>,
+                <span lang="zh-Hans">小笼包</span> <span class="translation">(Soup Dumplings)</span>,
+                <span lang="zh-Hans">芒果西米露</span> <span class="translation">(Mango Sago)</span>, and
+                <span lang="zh-Hans">红烧牛肉面</span> <span class="translation">(Braised Beef Noodle Soup)</span>.</p>
+            <p>The soup dumplings are my favorite. I’m gonna miss the Chinese food here when I go back to Chicago.</p>
             <figure>
-                <button type="button" aria-label="Enlarge the photo from Mom’s Pan Fried Bun">
+                <button type="button" aria-label="Enlarge the photo from Mom’s Pan Fried Buns">
                     <img src="images/toronto.webp" width="1440" height="1920"
                          alt="Braised beef noodle soup, three braised pork pan-fried buns, and mango sago">
                 </button>
             </figure>
-            <details class="comments">
-                <summary>Leave a comment</summary>
-            </details>
         </article>
     </main>
 
-    <template id="thread">
-        <p class="thread-status" role="status"></p>
-        <form hidden>
-            <label>Anonymous comment
-                <textarea name="body" rows="3" maxlength="500" placeholder="Write a reply…" required></textarea>
-            </label>
-            <div class="comment-actions">
-                <span>Public · No sign-in</span>
-                <button type="submit">Post comment</button>
-            </div>
-        </form>
-        <ol></ol>
-    </template>
-
     <footer id="contact" aria-label="Contact">
         <address>
-            <a href="mailto:jonejd4ve@gmail.com">jonejd4ve@gmail.com</a>
-            <a href="tel:+17347178198">734.717.8198</a>
             <a href="https://www.linkedin.com/in/dave-joneja/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://github.com/davejoneja" target="_blank" rel="noopener noreferrer">GitHub</a>
         </address>
