@@ -1,7 +1,5 @@
 const drawer = document.getElementById('drawer');
 const menuButton = document.getElementById('open-menu');
-const pageLink = drawer.querySelector('[aria-current="page"]');
-const contactLink = drawer.querySelector('a[href="#contact"]');
 
 menuButton.addEventListener('click', () => {
     drawer.showModal();
@@ -19,24 +17,15 @@ drawer.addEventListener('close', () => {
     menuButton.setAttribute('aria-expanded', 'false');
 });
 
-function updateNavigation() {
+function redirectLegacyAbout() {
     // Keep links to the former homepage biography working.
     if (location.hash === '#about' && !document.getElementById('about')) {
         location.replace('about.html');
-        return;
-    }
-
-    if (location.hash === '#contact') {
-        pageLink.removeAttribute('aria-current');
-        contactLink.setAttribute('aria-current', 'location');
-    } else {
-        contactLink.removeAttribute('aria-current');
-        pageLink.setAttribute('aria-current', 'page');
     }
 }
 
-window.addEventListener('hashchange', updateNavigation);
-updateNavigation();
+window.addEventListener('hashchange', redirectLegacyAbout);
+redirectLegacyAbout();
 
 const viewer = document.getElementById('viewer');
 if (viewer) {

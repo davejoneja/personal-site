@@ -129,7 +129,7 @@ dialog {
     height: 100%;
     max-height: 100%;
     margin: 0;
-    padding: 5rem clamp(2rem, 5vw, 3.1rem) 3.5rem;
+    padding: 5rem clamp(2rem, 5vw, 3.1rem) calc(1.75rem + env(safe-area-inset-bottom));
     color: #191919;
     background: #f7f5ef;
     transform: translateX(100%);
@@ -164,8 +164,9 @@ dialog {
     outline-color: #665e51;
 }
 
-nav {
+#drawer nav {
     display: flex;
+    flex: 1 0 auto;
     flex-direction: column;
     font-size: 1.55rem;
     line-height: 1.25;
@@ -180,12 +181,8 @@ nav a[aria-current] {
     font-style: italic;
 }
 
-.notice {
-    margin: 1.8rem 0 3rem;
-    color: #58554f;
-    font-size: 1.06rem;
-    font-style: italic;
-    line-height: 1.35;
+#drawer nav a:last-child {
+    margin-top: auto;
 }
 
 /* Contents and project descriptions */
@@ -213,9 +210,45 @@ nav a[aria-current] {
     color: var(--accent);
 }
 
-.toc a {
+.toc li a {
     display: block;
     line-height: 1.76;
+}
+
+.years {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 1.2rem;
+}
+
+.years h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.45rem;
+    font-weight: 500;
+    font-variant-numeric: lining-nums;
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 0.55rem;
+    margin-bottom: 0.45rem;
+    color: var(--accent);
+    font-size: 1.08rem;
+    font-variant-numeric: lining-nums;
+}
+
+.breadcrumb span {
+    opacity: 0.65;
+}
+
+code {
+    font-size: 0.8em;
+}
+
+#about p a {
+    text-decoration: underline;
+    text-decoration-color: #777;
+    text-underline-offset: 0.18em;
 }
 
 article, #about {
@@ -226,7 +259,7 @@ article + article, #about {
     padding-top: 0.4rem;
 }
 
-article h2, #about h2 {
+article h2, #about h2, #donate h1 {
     margin-bottom: 1.05rem;
     color: var(--heading);
     font-size: clamp(2rem, 4vw, 2.5rem);
@@ -279,6 +312,151 @@ figure img {
     margin: 0 0 0.4rem auto;
     padding: 1px 6px;
     color: var(--accent);
+}
+
+/* Journal */
+#journal {
+    margin-top: 2.6rem;
+}
+
+#journal article:first-of-type {
+    margin-top: 1.8rem;
+}
+
+#journal h3 {
+    margin: 0 0 0.8rem;
+    color: var(--heading);
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-variant-numeric: lining-nums;
+}
+
+#journal figure {
+    margin-top: 1.1rem;
+}
+
+.order {
+    margin-top: 0.8rem;
+    padding: 0;
+    list-style: none;
+}
+
+.order li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.8rem;
+    margin-bottom: 0.35rem;
+}
+
+.order span {
+    font-family: "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+    font-size: 0.79em;
+    color: var(--accent);
+}
+
+@media (max-width: 30rem) {
+    .order span {
+        flex-basis: 100%;
+    }
+}
+
+#journal figure img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: 50% 25%;
+}
+
+.comments {
+    margin-top: 0.35rem;
+    font-size: 1.12rem;
+}
+
+.comments summary {
+    width: fit-content;
+    list-style: none;
+    padding: 0.55rem 0;
+    font-size: 1rem;
+    font-style: italic;
+    color: #908e8a;
+    cursor: pointer;
+}
+
+.comments summary::-webkit-details-marker {
+    display: none;
+}
+
+.comments summary:is(:hover, :focus-visible),
+.comments[open] summary {
+    color: var(--ink);
+}
+
+.thread-status, .comments time, .comment-actions span {
+    color: var(--accent);
+    font-size: 1rem;
+}
+
+.comments form {
+    margin-top: 1rem;
+}
+
+.comments textarea {
+    display: block;
+    width: 100%;
+    margin: 0.45rem 0;
+    padding: 0.65rem;
+    font: inherit;
+    color: var(--ink);
+    background: #19191b;
+    border: 1px solid #555;
+    border-radius: 3px;
+    resize: vertical;
+}
+
+.comment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.comment-actions button {
+    padding: 0.45rem 0.9rem;
+    border-radius: 3px;
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.comment-actions button:disabled {
+    opacity: 0.6;
+}
+
+.comments ol {
+    list-style: none;
+    padding: 0;
+}
+
+.comments li {
+    margin-top: 1.4rem;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* Resume */
+#resume {
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - var(--header-height) - 2.3rem);
+    height: calc(100dvh - var(--header-height) - 2.3rem);
+    min-height: 18rem;
+}
+
+#resume object {
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    border: 0;
 }
 
 /* Contact */
@@ -340,7 +518,15 @@ footer a[href^="tel"] {
         font-size: 1.19rem;
     }
 
-    .toc a {
+    .years {
+        grid-template-columns: 1fr;
+    }
+
+    .years h3 {
+        font-size: 1.3rem;
+    }
+
+    .toc li a {
         line-height: 1.95;
     }
 

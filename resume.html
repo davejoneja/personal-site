@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resume — Dave Joneja</title>
+    <meta name="description" content="View or download Dave Joneja’s resume.">
+    <meta property="og:title" content="Resume — Dave Joneja">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.davejoneja.com/resume.html">
+    <meta property="og:image" content="https://www.davejoneja.com/images/d-share.png">
+    <meta property="og:image:alt" content="Dave Joneja’s white D logo on black">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.davejoneja.com/images/d-share.png">
+    <link rel="icon" href="images/d.ico">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/site.js" defer></script>
+    <script src="js/resume.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Dave Joneja</h1>
+        <button class="menu-button" id="open-menu" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <dialog id="drawer" aria-label="Site menu">
+        <button class="menu-button" type="button" aria-label="Close menu" autofocus>
+            <span></span><span></span>
+        </button>
+        <nav aria-label="Main">
+            <a href="index.html">Projects</a>
+            <a href="about.html">About me</a>
+            <a href="journal.html">Journal</a>
+            <a href="#resume" aria-current="page">Resume</a>
+            <a href="donate.html">Donate</a>
+        </nav>
+    </dialog>
+
+    <main id="resume">
+        <a href="resume/resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <p role="status" hidden>My resume will be available here soon.</p>
+        <noscript><p>Use the Open PDF link to view my resume.</p></noscript>
+    </main>
+</body>
+</html>

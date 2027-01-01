@@ -1,0 +1,12 @@
+{
+    "name": "dave-journal-comments",
+    "main": "worker.js",
+    "compatibility_date": "2026-01-01",
+    "observability": { "enabled": false },
+    "d1_databases": [
+        { "binding": "DB", "database_name": "dave-journal-comments" }
+    ],
+    "ratelimits": [
+        { "name": "POST_LIMIT", "namespace_id": "261231", "simple": { "limit": 4, "period": 60 } }
+    ]
+}

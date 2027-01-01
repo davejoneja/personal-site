@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leave a tip for Dave Joneja</title>
+    <meta name="description" content="Support Dave Joneja’s work with a one-time tip through PayPal.">
+    <meta property="og:title" content="Leave a tip for Dave Joneja">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.davejoneja.com/donate.html">
+    <meta property="og:image" content="https://www.davejoneja.com/images/d-share.png">
+    <meta property="og:image:alt" content="Dave Joneja’s white D logo on black">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.davejoneja.com/images/d-share.png">
+    <link rel="icon" href="images/d.ico">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/donate.css">
+    <script src="js/site.js" defer></script>
+    <script src="https://www.paypal.com/sdk/js?client-id=BAAMh8BK7-wiUz7e9D3eAJfoKyI_JBfDJeg8M4pCRK7b9SdxW3w0cnFmINPdYcGjOvx-wkww9fyhTki1to&amp;components=hosted-buttons&amp;enable-funding=venmo&amp;currency=USD" defer></script>
+    <script src="js/donate.js" defer></script>
+</head>
+<body>
+    <header>
+        <button class="menu-button" id="open-menu" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <dialog id="drawer" aria-label="Site menu">
+        <button class="menu-button" type="button" aria-label="Close menu" autofocus>
+            <span></span><span></span>
+        </button>
+        <nav aria-label="Main">
+            <a href="index.html">Projects</a>
+            <a href="about.html">About me</a>
+            <a href="journal.html">Journal</a>
+            <a href="resume.html">Resume</a>
+            <a href="#donate" aria-current="page">Donate</a>
+        </nav>
+    </dialog>
+
+    <main id="donate">
+        <h1>Leave a tip</h1>
+        <p>Thank you for supporting my work.</p>
+
+        <div class="tip-options" role="group" aria-label="Choose a tip in US dollars" hidden>
+            <button type="button" value="5" aria-pressed="false">$5</button>
+            <button type="button" value="10" aria-pressed="false">$10</button>
+            <button type="button" value="25" aria-pressed="false">$25</button>
+            <button type="button" value="" aria-pressed="false">Custom</button>
+        </div>
+        <div id="paypal-container-GC6BXQRYUWT5Y"></div>
+        <a id="paypal-direct" href="https://www.paypal.com/ncp/payment/GC6BXQRYUWT5Y">Leave a tip on PayPal</a>
+    </main>
+
+</body>
+</html>
