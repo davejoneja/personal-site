@@ -16,125 +16,89 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://www.davejoneja.com/images/d-share.png">
     <link rel="icon" href="images/d.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/site.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <a class="site-name" href="#" aria-label="Dave Joneja, home">DAVE JONEJA</a>
+    <header>
+        <h1>Dave Joneja</h1>
+        <button class="menu-button" id="open-menu" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
-    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-    <aside class="menu-panel" id="site-menu" aria-hidden="true" inert>
-        <nav class="primary-nav" aria-label="Primary navigation">
-            <a href="#">RESUME</a>
-            <a href="#projects">PROJECTS</a>
-            <a href="#about">ABOUT ME</a>
+    <dialog id="drawer" aria-label="Site menu">
+        <button class="menu-button" type="button" aria-label="Close menu" autofocus>
+            <span></span><span></span>
+        </button>
+        <nav aria-label="Main">
+            <a href="#projects" aria-current="page">Projects</a>
+            <a href="about.html">About me</a>
+            <a href="#contact">Contact</a>
         </nav>
-        <p class="site-notice">This website is currently under construction. Check back soon.</p>
-        <address class="contact-details">
-            <a href="tel:+17347178198">734.717.8198</a>
-            <a href="mailto:jonejd4ve@gmail.com">jonejd4ve@gmail.com</a>
-        </address>
-    </aside>
+        <p class="notice">This website is currently under construction. Check back soon.</p>
+    </dialog>
 
-    <main class="page-content">
-        <section id="about" aria-labelledby="about-title" tabindex="-1">
-            <h1 id="about-title">ABOUT ME</h1>
-            <p>I’m Dave Joneja, a web developer. I like learning how to build tools I use myself.</p>
-            <p>I studied computer science at Northern Illinois University.</p>
-            <p>At Xcite Esports, I helped build the platform behind our tournaments in Illinois. We give high school players a chance to compete and get noticed by collegiate and professional teams.</p>
-            <p>I played varsity VALORANT at NIU and enjoy competing in tournaments and at LANs.</p>
-            <p>Outside of development, I paint, create digital art, and edit my own videos.</p>
-            <a href="#projects">VIEW PROJECTS <span aria-hidden="true">&rarr;</span></a>
+    <main>
+        <section id="projects" class="toc" aria-labelledby="contents-title">
+            <h2 class="label" id="contents-title">Projects</h2>
+            <ul>
+                <li><a href="#xcite">Xcite Esports</a></li>
+                <li><a href="#lite">Lite Up Ur Lyfe Auto Parts</a></li>
+                <li><a href="#visible">Visible Invincibles</a></li>
+            </ul>
         </section>
-        <section id="projects" aria-labelledby="projects-title" tabindex="-1">
-            <h1 id="projects-title">PROJECTS</h1>
-            <div class="projects">
-                <article class="project">
-                    <div class="preview xcite">
-                        <img src="images/xcite.webp" width="1440" height="810"
-                             alt="Xcite Esports showing the Valorant bracket for the Christmas Invitational">
-                    </div>
-                    <h2>
-                        <a href="https://playxcite.com/" target="_blank" rel="noopener noreferrer"
-                           aria-label="Xcite Esports at playxcite.com" title="playxcite.com">
-                            XCITE ESPORTS&nbsp;<svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                <path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.8"/>
-                            </svg>
-                        </a>
-                    </h2>
-                    <p>I worked on Xcite using vanilla JavaScript, Node.js, and Express. Running a live site taught me how to keep sensitive data on the server and limit what the browser receives.</p>
-                </article>
-                <article class="project">
-                    <div class="preview auto-parts">
-                        <img src="images/auto-parts.webp" width="1440" height="810"
-                             alt="Lite Up Ur Lyfe storefront with a cat on the homepage and a link to the parts catalog">
-                    </div>
-                    <h2>
-                        <a href="https://github.com/davejoneja/CSCI467-f" target="_blank" rel="noopener noreferrer"
-                           aria-label="Lite Up Ur Lyfe Auto Parts on GitHub" title="GitHub">
-                            LITE UP UR LYFE AUTO PARTS&nbsp;<svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                <path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.8"/>
-                            </svg>
-                        </a>
-                    </h2>
-                    <p>Our team built the store with JavaScript, PHP, and SQL. I learned how to pass cart data from the browser to the server and save each order across related tables.</p>
-                </article>
-                <article class="project">
-                    <div class="preview invincibles">
-                        <img src="images/visible-invincibles.webp" width="1440" height="810"
-                             alt="Young Invincibles alumni dashboard with news and a national leaderboard">
-                    </div>
-                    <h2>
-                        <a href="https://github.com/EtherAwaits/UNIV301-6" target="_blank" rel="noopener noreferrer"
-                           aria-label="Visible Invincibles on GitHub" title="GitHub">
-                            VISIBLE INVINCIBLES&nbsp;<svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                                <path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.8"/>
-                            </svg>
-                        </a>
-                    </h2>
-                    <p>I built the events page with JavaScript and Tailwind CSS. I learned to keep the calendar and agenda in sync by filtering the same event data for both views.</p>
-                </article>
-            </div>
-        </section>
+
+        <article id="xcite">
+            <h2>Xcite Esports</h2>
+            <p>Xcite Esports hosts VALORANT tournaments in Illinois for high school players pursuing collegiate or professional competition. Players can register a team of five or use the free agent directory to find teammates.</p>
+            <p>On match day, spectators can follow a team through the live bracket. As organizers report scores, the bracket shows who advances, who drops to the lower bracket, and who plays next.</p>
+            <figure>
+                <button type="button" aria-label="Enlarge Xcite tournament bracket">
+                    <img src="images/xcite.webp" width="1440" height="810"
+                         alt="Eight teams progressing through the upper bracket of the Christmas Invitational">
+                </button>
+            </figure>
+        </article>
+
+        <article id="lite">
+            <h2>Lite Up Ur Lyfe Auto Parts</h2>
+            <p>Lite Up Ur Lyfe is an online auto parts store with a shared inventory for the storefront and warehouse. Customers can search by name or part number, check availability, and see shipping costs based on the weight of their order.</p>
+            <p>After checkout, the order appears in the warehouse queue. Staff can review the parts list and mark the shipment complete. When a new delivery arrives, the quantities they enter update the stock customers see in the catalog.</p>
+            <figure>
+                <button type="button" aria-label="Enlarge auto parts storefront">
+                    <img src="images/auto-parts.webp" width="1440" height="810"
+                         alt="Lite Up Ur Lyfe storefront with a cat behind the catalog link">
+                </button>
+            </figure>
+        </article>
+
+        <article id="visible">
+            <h2>Visible Invincibles</h2>
+            <p>Visible Invincibles is a prototype community portal for Young Invincibles alumni. Members can find volunteer opportunities, join discussions, and earn points toward rewards by taking part in events.</p>
+            <p>The events page pairs a monthly calendar with a detailed agenda. Alumni interested in education, for example, can filter both views to find a financial aid workshop, check the time, and register from the same page.</p>
+            <figure>
+                <button type="button" aria-label="Enlarge events calendar">
+                    <img src="images/visible-invincibles.webp" width="1920" height="1080"
+                         alt="Events page with a color-coded monthly calendar beside a list of upcoming events">
+                </button>
+            </figure>
+        </article>
     </main>
 
-    <script>
-        const menuButton = document.querySelector('.menu-toggle');
-        const menuPanel = document.querySelector('.menu-panel');
+    <footer id="contact" aria-label="Contact">
+        <address>
+            <a href="mailto:jonejd4ve@gmail.com">jonejd4ve@gmail.com</a>
+            <a href="tel:+17347178198">734.717.8198</a>
+            <a href="https://www.linkedin.com/in/dave-joneja/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/davejoneja" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </address>
+    </footer>
 
-        function setMenu(open) {
-            document.body.classList.toggle('menu-is-open', open);
-            menuButton.setAttribute('aria-expanded', String(open));
-            menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-            menuPanel.inert = !open;
-            menuPanel.setAttribute('aria-hidden', String(!open));
-            document.querySelector('.page-content').inert = open;
-            document.querySelector('.site-header').inert = open;
-            if (!open) menuButton.focus({ preventScroll: true });
-        }
-
-        menuButton.addEventListener('click', () => {
-            setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
-        });
-
-        menuPanel.addEventListener('click', (event) => {
-            if (event.target.closest('a')) setMenu(false);
-        });
-
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-                setMenu(false);
-            }
-        });
-    </script>
+    <dialog id="viewer" aria-label="Project image">
+        <button type="button">Close ×</button>
+        <img alt="">
+    </dialog>
 </body>
 </html>
